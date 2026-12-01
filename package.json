@@ -29,7 +29,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-redux": "9.3.1",
-    "react-router-dom": "7.18.4",
+    "react-router-dom": "7.18.7",
     "typescript": "5.9.3"
   },
   "devDependencies": {
